@@ -1,1 +1,3 @@
-plaveholder
+[PSUEDO FOR MAIN FETCH CYCLE IN MEMORY (ABSTRACT)](https://github.com/ElliotBre/Ralph/wiki/MAIN-FETCH-LOOP-FOR-MEMORY)
+
+||
