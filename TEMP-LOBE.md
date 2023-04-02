@@ -1,3 +1,7 @@
 [PSUEDO FOR MAIN FETCH CYCLE IN MEMORY (ABSTRACT)](https://github.com/ElliotBre/Ralph/wiki/MAIN-FETCH-LOOP-FOR-MEMORY)
 
 ||
+
+[FETCH CYCLE THEORY /  CONTEXT FOR BUILD](https://github.com/ElliotBre/Ralph/wiki/FETCH-CYCLE-FOR-MEMORY-THEORY)
+
+||
